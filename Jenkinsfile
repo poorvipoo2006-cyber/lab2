@@ -15,10 +15,11 @@ pipeline {
         }
 
         stage('2. Application Build & Test') {
-            steps {
-               bat 'C:\\Users\\student\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe'
-            }
-        }
+           steps {
+                bat 'python --version'
+                bat 'python -m pytest'
+           }
+       }
 
         stage('3. Build & Tag Docker Image') {
             steps {
